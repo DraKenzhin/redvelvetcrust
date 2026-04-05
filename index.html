@@ -1,0 +1,168 @@
+<!-- ===================== index.html ===================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Velvet Cake</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff5f5;
+    }
+    header {
+      background: #8b0000;
+      color: white;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 15px;
+    }
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .hero h1 {
+      color: #8b0000;
+      font-size: 40px;
+    }
+    .cakes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .cake-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+    }
+    .cake-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .cake-card h3 {
+      margin: 10px 0;
+      color: #8b0000;
+    }
+    .cake-card p {
+      padding: 0 10px 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Red Velvet Cake</h2>
+  <nav>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Delicious Red Velvet Cakes</h1>
+  <p>Freshly baked with love 🍰</p>
+</section>
+
+<section class="cakes">
+  <div class="cake-card">
+    <img src="https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/easy_chocolate_cake_31070_16x9.jpg" alt="cake">
+    <h3>Chocolate Cake</h3>
+    <p>Kasing sarap ng pagmamahal na di mo nadama?.</p>
+  </div>
+
+  <div class="cake-card">
+    <img src="https://funcakes.com/content/uploads/2022/08/F54330_FunCakes_Choco_Drip_Light_Red_Ambience-960x960-c-default.jpg" alt="cake">
+    <h3>Red Velvet</h3>
+    <p>Kasing sarap ng pagmamahal na di mo nadama?</p>
+  </div>
+
+  <div class="cake-card">
+    <img src="https://food.fnr.sndimg.com/content/dam/images/food/fullset/2014/1/29/1/FN_St-Patricks-Day-Green-Velvet-Layer-Cake_s4x3.jpg.rend.hgtvcom.1280.1280.suffix/1391199935993.webp" alt="cake">
+    <h3>Matcha Cake</h3>
+    <p>Kasing sarap ng pagmamahal na di mo nadama?</p>
+  </div>
+
+  <div class="cake-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqS1T8nIUP-h3M7_BTAmLVVOF3SJ0oZFbSPg&s" alt="cake">
+    <h3>Velvet Cupcakes</h3>
+    <p>Kasing sarap ng pagmamahal na di mo nadama?</p>
+  </div>
+</section>
+
+</body>
+</html>
+
+
+<!-- ===================== login.html ===================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Red Velvet Cake</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('https://source.unsplash.com/1600x900/?cake') no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .login-box {
+      background: rgba(255,255,255,0.9);
+      padding: 30px;
+      border-radius: 15px;
+      width: 300px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    .login-box h2 {
+      color: #8b0000;
+    }
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      background: #8b0000;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .login-box button:hover {
+      background: #a00000;
+    }
+  </style>
+</head>
+<body>
+
+<div class="login-box">
+  <h2>Login</h2>
+  <form>
+    <input type="text" placeholder="Username" required>
+    <input type="password" placeholder="Password" required>
+    <button type="submit">Login</button>
+  </form>
+</div>
+
+</body>
+</html>
